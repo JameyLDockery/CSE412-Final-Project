@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Environment variables (copy backend/.env.example to backend/.env)
+.env
+
+# Node
+node_modules/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
