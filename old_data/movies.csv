@@ -1,0 +1,11 @@
+name,image,releaseYear,length,userRating,status,userComments,genreId,userId
+Interstellar,interstellar.jpg,2014,169,10,watched,Incredible soundtrack and visuals.,1,1
+Dune: Part Two,dune2.jpg,2024,166,9,watched,Best theater experience of the year.,1,1
+The Dark Knight,dark_knight.jpg,2008,152,10,watched,Heath Ledger was phenomenal.,2,1
+Blade Runner 2049,br2049.jpg,2017,164,,planning to watch,Saving this for the weekend.,1,1
+Hereditary,hereditary.jpg,2018,127,9,watched,Genuinely terrifying ending.,3,2
+Get Out,get_out.jpg,2017,104,9,watched,Brilliant psychological thriller.,3,2
+Morbius,morbius.jpg,2022,104,2,dropped,Stopped watching halfway through.,2,2
+Spider-Man: Across the Spider-Verse,spiderverse2.jpg,2023,140,10,watched,Every frame is a work of art.,5,3
+Oppenheimer,oppenheimer.jpg,2023,180,,planning to watch,Need a free 3-hour block for this.,4,3
+Whiplash,whiplash.jpg,2014,106,10,watched,Intense from start to finish.,4,4
