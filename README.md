@@ -4,6 +4,7 @@ CSE 412 Group 01
 
 Team Members:
 - Peter Forbes
+- Jamey Dockery
 
 A web app for keeping track of the movies you want to watch, have watched, or have
 dropped. You can rate them, leave comments, and see stats about your watching habits.
