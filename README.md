@@ -1,6 +1,6 @@
 # The Movie Watchlist System (TMWS)
 
-CSE 412 Group 01: Jesus Chavez Amaya, Jamey Dockery, Noor Aljubury, Peter Forbes
+CSE 412 Group 01: Peter Forbes
 
 A web app for keeping track of the movies you want to watch, have watched, or have
 dropped. You can rate them, leave comments, and see stats about your watching habits.
